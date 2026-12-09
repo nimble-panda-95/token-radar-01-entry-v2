@@ -1,16 +1,11 @@
-# Token Radar — radar-2
+# token-radar-01-entry-v2
+
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/nimble-panda-95/token-radar-01-entry-v2/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/nimble-panda-95/token-radar-01-entry-v2/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 A token launch radar: it ranks pre-token protocols by an implied value derived
 only from the sealed snapshot, and gives every protocol a concrete farm plan.
-
-## Run
-
-```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts --input ../input/snapshot.json
-```
-
-Node 22+, standard library only. The program writes `board.json`, `data.js`,
-`dashboard/`, `screenshots/` and `dossier.json` to the output directory.
 
 ## Model (radar-2)
 
@@ -42,3 +37,16 @@ wallet setup, a primary action, a second qualifying action, a weekly cadence,
 a hold window, a second-chain (or second-pool) position, a points check, and
 an unwind plan. Each step states its cost (chain gas plus capital at risk)
 and its time. No protocol name is special-cased anywhere.
+
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts --input ../input/snapshot.json
+```
+
+Node 22+, standard library only. The program writes `board.json`, `data.js`,
+`dashboard/`, `screenshots/` and `dossier.json` to the output directory.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=gxqxvh9t&utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
